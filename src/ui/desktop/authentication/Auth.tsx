@@ -394,8 +394,8 @@ export function Auth({
       };
       toast.error(
         error?.response?.data?.error ||
-          error?.message ||
-          t("errors.failedPasswordReset"),
+        error?.message ||
+        t("errors.failedPasswordReset"),
       );
     } finally {
       setResetLoading(false);
@@ -991,8 +991,8 @@ export function Auth({
                 }}
               >
                 {theme === "dark" ||
-                (theme === "system" &&
-                  window.matchMedia("(prefers-color-scheme: dark)").matches) ? (
+                  (theme === "system" &&
+                    window.matchMedia("(prefers-color-scheme: dark)").matches) ? (
                   <Moon className="w-4 h-4" />
                 ) : (
                   <Sun className="w-4 h-4" />
@@ -1047,6 +1047,15 @@ export function Auth({
           }}
         >
           <div className="relative text-center px-8">
+            {/* LOGO */}
+            <div className="flex justify-center mb-6">
+              <img
+                src="/logo.png"
+                alt="MSQUBE Logo"
+                className="w-20 h-20 object-contain"
+              />
+            </div>
+            {/* TITLE */}
             <div
               className="text-7xl font-bold tracking-wider mb-4 text-foreground"
               style={{
@@ -1054,8 +1063,10 @@ export function Auth({
                   "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
               }}
             >
-            MSQUBE
+              MSQUBE
             </div>
+
+            {/* TAGLINE */}
             <div className="text-lg text-muted-foreground tracking-widest font-light">
               {t("auth.tagline")}
             </div>
@@ -1584,10 +1595,10 @@ export function Auth({
                               }}
                             >
                               {theme === "dark" ||
-                              (theme === "system" &&
-                                window.matchMedia(
-                                  "(prefers-color-scheme: dark)",
-                                ).matches) ? (
+                                (theme === "system" &&
+                                  window.matchMedia(
+                                    "(prefers-color-scheme: dark)",
+                                  ).matches) ? (
                                 <Moon className="w-4 h-4" />
                               ) : (
                                 <Sun className="w-4 h-4" />
