@@ -1,0 +1,11 @@
+[Flatpak Ref]
+Name=Msqube
+Branch=stable
+Title=Msqube - SSH Server Management Platform
+IsRuntime=false
+Url=https://github.com/Msqube-SSH/Msqube/releases/download/VERSION_PLACEHOLDER/termix_linux_flatpak.flatpak
+RuntimeRepo=https://flathub.org/repo/flathub.flatpakrepo
+Comment=Web-based server management platform with SSH terminal, tunneling, and file editing
+Description=Msqube is an open-source, forever-free, self-hosted all-in-one server management platform. It provides SSH terminal access, tunneling capabilities, and remote file management.
+Icon=https://raw.githubusercontent.com/Msqube-SSH/Msqube/main/public/icon.png
+Homepage=https://github.com/Msqube-SSH/Msqube
