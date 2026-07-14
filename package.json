@@ -44,7 +44,7 @@
     "guacamole-lite": "^1.2.0",
     "https-proxy-agent": "^7.0.6",
     "js-yaml": "^4.1.1",
-    "jose": "^5.2.3",
+    "jose": "^6.2.2",
     "jsonwebtoken": "^9.0.2",
     "jszip": "^3.10.1",
     "multer": "^2.0.2",
